@@ -15,8 +15,10 @@ We provide instructions for Linux and OSX X86-64, for which we provide pre-compi
 
 ### Clone the source code
 
+```bash
 git clone -b feature/autotesting git@github.com:pharo-project/opensmalltalk-vm.git
 git clone git@github.com:Alamvic/ranger.git
+```
 
 ### Download the external libraries
 
@@ -29,8 +31,10 @@ Install minizinc following it's instructions (https://www.minizinc.org/)
 
 ### Get Pharo, load the simulation environment and ranger
 
+```bash
 wget -O- https://get.pharo.org/100+vm | bash
 ./pharo-ui Pharo.image
+```
 
 Once in the IDE, open a playground from the menu (Browse>Playground).
 Copy the following code snipped, click on the Play button and wait until it finishes
@@ -52,9 +56,14 @@ Metacello new
 
 1. Check minizinc is in the path (e.g., `minizinc --version` from the terminal should returna  version)
 2. Check that Pharo finds the libraries
-	2.1 Unicorn: Execute from a playground `UnicornLibrary uniqueInstance libraryName` should return the library path
-	2.1 LLVM: Execute from a playground `LibLLVMDisassembler uniqueInstance ffiLibraryName` should return the library path
-3. Run LLVM disassembler and Minizinc tests in the test runner (see screenshot in )
+	2.1 Unicorn: Execute from a playground `UnicornLibrary uniqueInstance libraryName` with `print it`. It should return the library path
+	2.1 LLVM: Execute from a playground `LibLLVMDisassembler uniqueInstance ffiLibraryName` with `print it`. It should return the library path
+<img width="528" alt="imagen" src="https://user-images.githubusercontent.com/708322/156740401-9eccfc1e-7557-4cf7-b2aa-90c0a0b1362d.png">
+
+3. Run LLVM disassembler and Minizinc tests in the test runner (see screenshot in https://github.com/Alamvic/ranger/wiki/Quick-Start)
+
+<img width="700" alt="imagen" src="https://user-images.githubusercontent.com/708322/156740235-c52495ef-c07c-4917-bbbd-1572c3e98073.png">
+
 
 ### Running Ranger
 
