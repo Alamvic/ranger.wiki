@@ -88,7 +88,7 @@ To reproduce the results of the article, each test class should be run separatel
 ### Claims supported by the artifact (RASimpleStackBasedCogitTest)
 
 - 1308 ran
-- 20 errors
+- 18 errors (20 - 2 curated, see below)
 
 **Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
 We manually filtered out bytecode 19 from the results in the article.
@@ -98,7 +98,7 @@ Thus, this means a total of *18* differences.
 ### Claims supported by the artifact (RAStackToRegisterMappingCogitTest)
 
 - 1308 ran
-- 12 errors
+- 10 errors (12 - 2 curated, see below)
 
 **Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
 We manually filtered out bytecode 19 from the results in the article.
@@ -108,7 +108,7 @@ Thus, this means a total of *18* differences.
 ### Claims supported by the artifact (RARegisterAllocatingCogitTest)
 
 - 1308 ran
-- 12 errors
+- 10 errors (12 - 2 curated, see below)
 
 **Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
 We manually filtered out bytecode 19 from the results in the article.
@@ -126,6 +126,6 @@ Thus, this means a total of *18* differences.
 
 ### Claims to be added in the final article (Result Analysis)
 
-The manual analysis of results was *dumped* as issues in the VM repository: 
+The manual analysis of results and their categorization was *dumped* as issues in the VM repository:
 
 https://github.com/pharo-project/opensmalltalk-vm/issues?q=is%3Aissue+is%3Aopen+label%3Aranger
