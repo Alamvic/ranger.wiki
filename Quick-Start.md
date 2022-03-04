@@ -77,5 +77,55 @@ And click on `Run Selected`
 
 <img width="697" alt="imagen" src="https://user-images.githubusercontent.com/708322/156739821-e95d9f8e-7e14-4341-a1ba-d64abf67121b.png">
 
-
 ## Step-by-Step Instructions
+
+To reproduce the results of the article, each test class should be run separately:
+ - RASimpleStackBasedCogitTest => corresponds to the Simple Stack BC Compiler in Table 2
+ - RAStackToRegisterMappingCogitTest => corresponds to the Stack-to-Register BC Compiler in Table 2
+ - RARegisterAllocatingCogitTest => corresponds to the Linear-Scan Allocator BC Compiler in Table 2
+ - RAPrimitiveAutoTest => corresponds to the Native Methods (primitives) in Table 2
+
+### Claims supported by the artifact (RASimpleStackBasedCogitTest)
+
+- 1308 ran
+- 20 errors
+
+**Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
+We manually filtered out bytecode 19 from the results in the article.
+This is because its failure is caused by missing support in Ranger.
+Thus, this means a total of *18* differences.
+
+### Claims supported by the artifact (RAStackToRegisterMappingCogitTest)
+
+- 1308 ran
+- 12 errors
+
+**Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
+We manually filtered out bytecode 19 from the results in the article.
+This is because its failure is caused by missing support in Ranger.
+Thus, this means a total of *18* differences.
+
+### Claims supported by the artifact (RARegisterAllocatingCogitTest)
+
+- 1308 ran
+- 12 errors
+
+**Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
+We manually filtered out bytecode 19 from the results in the article.
+This is because its failure is caused by missing support in Ranger.
+Thus, this means a total of *18* differences.
+
+### Claims supported by the artifact (RAPrimitiveAutoTest)
+
+- 1308 ran
+- 20 errors
+
+**Curation:** We filtered out bytecode 19 from the results in the article.
+This is because its failure is caused by missing support in Ranger.
+Thus, this means a total of *18* differences.
+
+### Claims to be added in the final article (Result Analysis)
+
+The manual analysis of results was *dumped* as issues in the VM repository: 
+
+https://github.com/pharo-project/opensmalltalk-vm/issues?q=is%3Aissue+is%3Aopen+label%3Aranger
