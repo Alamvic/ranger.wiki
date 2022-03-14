@@ -88,12 +88,7 @@ To reproduce the results of the article, each test class should be run separatel
 ### Claims supported by the artifact (RASimpleStackBasedCogitTest)
 
 - 1308 ran
-- 18 errors (20 - 2 curated, see below)
-
-**Curation:** We automatically filtered 170 tests (skipped) that executed tests with wrong frames as described in Section 3.4 (Invalid Frame).
-We manually filtered out bytecode 19 from the results in the article.
-This is because its failure is caused by missing support in Ranger.
-Thus, this means a total of *18* differences.
+- 20 errors
 
 ### Claims supported by the artifact (RAStackToRegisterMappingCogitTest)
 
