@@ -16,7 +16,7 @@ We provide instructions for Linux and OSX X86-64, for which we provide pre-compi
 ### Clone the source code
 
 ```bash
-git clone -b feature/autotesting git@github.com:pharo-project/opensmalltalk-vm.git
+git clone -b feat/autotesting git@github.com:pharo-project/opensmalltalk-vm.git
 git clone git@github.com:Alamvic/ranger.git
 ```
 
