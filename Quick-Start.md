@@ -37,7 +37,7 @@ You can install the solver using the instructions found in [this post](https://s
 ### Get Pharo, load the simulation environment and ranger
 
 ```bash
-wget -O- https://get.pharo.org/100+vm | bash
+wget -O- https://get.pharo.org/110+vm | bash
 ./pharo-ui Pharo.image
 ```
 
