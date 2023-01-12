@@ -37,8 +37,11 @@ You can install the solver using the instructions found in [this post](https://s
 ### Get Pharo, load the simulation environment and ranger
 
 ```bash
+mkdir bin
+cd bin
 wget -O- https://get.pharo.org/110+vm | bash
-./pharo-ui Pharo.image
+cd ..
+./bin/pharo-ui ./bin/Pharo.image
 ```
 
 Once in the IDE, open a playground from the menu (Browse>Playground).
