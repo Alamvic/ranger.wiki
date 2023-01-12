@@ -35,7 +35,10 @@ Install MiniZinc following it's instructions (https://www.minizinc.org/)
 You will need 
  - MiniZinc (minizinc.org)
  - Make sure that it's in the PATH (see https://www.minizinc.org/doc-2.2.3/en/installation.html)
- - The **or-tools** solver. You can install the solver using the instructions found in [this post](https://stackoverflow.com/questions/61534787/how-can-i-install-googles-cp-solver-or-tools-in-minizinc)
+ - The **or-tools** solver. You can install the solver using the instructions found in [this post](https://stackoverflow.com/questions/61534787/how-can-i-install-googles-cp-solver-or-tools-in-minizinc). 
+    - Download from github releases (We have tested for example version 9.5)
+    - Move it close to the rest of the files `mv ~/Downloads/Google.OrTools.runtime.osx-arm64.9.5.2237.nupkg .`
+    - configure the MiniZinc IDE to find it
 
 ### Get Pharo, load the simulation environment and ranger
 
