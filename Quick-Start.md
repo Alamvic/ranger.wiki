@@ -27,8 +27,8 @@ Download and unzip libllvm-full.zip and libunicorn.zip from:
 - Linux x86-64: https://files.pharo.org/vm/pharo-spur64/Linux-x86_64/third-party/
 - OSX x86-64: https://files.pharo.org/vm/pharo-spur64/Darwin-x86_64/third-party/
 - OSX ARM64: 
- - brew installation of llvm has everything needed `brew install llvm`
- - unicorn can be built from https://github.com/pharo-project/unicorn + `make install`
+  - brew installation of llvm has everything needed `brew install llvm`
+  - unicorn can be built from https://github.com/pharo-project/unicorn + `make install`
 
 Install MiniZinc following it's instructions (https://www.minizinc.org/)
 You will need MiniZinc + the or-tools solver.
