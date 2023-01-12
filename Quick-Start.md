@@ -16,7 +16,7 @@ We provide instructions for Linux and OSX X86-64, for which we provide pre-compi
 ### Clone the source code
 
 ```bash
-git clone -b feat/autotesting git@github.com:pharo-project/opensmalltalk-vm.git
+git clone -b feat/autotesting git@github.com:pharo-project/pharo-vm.git
 git clone git@github.com:Alamvic/ranger.git
 ```
 
@@ -47,7 +47,7 @@ Copy the following code snipped, click on the Play button and wait until it fini
 ```smalltalk
 Metacello new
   baseline: 'VMMaker';
-  repository: 'gitlocal://./opensmalltalk-vm';
+  repository: 'gitlocal://./pharo-vm';
   load;
   lock.
 Metacello new
