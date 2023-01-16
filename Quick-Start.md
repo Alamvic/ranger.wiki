@@ -16,7 +16,7 @@ We provide instructions for Linux and OSX X86-64, for which we provide pre-compi
 ### Clone the source code
 
 ```bash
-git clone -b feat/autotesting git@github.com:pharo-project/pharo-vm.git
+git clone -b feat/ranger2 git@github.com:pharo-project/pharo-vm.git
 git clone git@github.com:Alamvic/ranger.git
 ```
 
@@ -93,7 +93,10 @@ And click on `Run Selected`
 
 ## Step-by-Step Instructions
 
-To reproduce the results of the article, each test class should be run separately:
+To reproduce the results of the article, the instructions above should be run against the `feat/autotesting` branch.
+Moreover, since the experiment was done using Unicorn 1 and an x86-64 OSX version, those should be used too.
+
+Then, each test class should be run separately:
  - RASimpleStackBasedCogitTest => corresponds to the Simple Stack BC Compiler in Table 2
  - RAStackToRegisterMappingCogitTest => corresponds to the Stack-to-Register BC Compiler in Table 2
  - RARegisterAllocatingCogitTest => corresponds to the Linear-Scan Allocator BC Compiler in Table 2
